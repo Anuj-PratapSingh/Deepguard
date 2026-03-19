@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+requests
+opencv-python
+numpy
+google-genai
+python-dotenv
